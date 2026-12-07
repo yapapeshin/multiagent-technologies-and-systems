@@ -65,7 +65,7 @@ public class CustomerBehaviour extends TickerBehaviour {
                 busy = false; done++; req++;
                 if (done >= MAX) {
                     System.out.println("\n=== ВСЕ АУКЦИОНЫ ЗАВЕРШЕНЫ ===");
-                    System.exit(0);
+                    myAgent.doDelete();
                 }
             }
         });
